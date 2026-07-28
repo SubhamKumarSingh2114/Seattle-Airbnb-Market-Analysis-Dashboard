@@ -516,8 +516,8 @@ You are free to use, share, and adapt this project for educational and non-comme
       <b>Subham Kumar Singh</b><br/>
       <i>B.Tech Student | Aspiring Data Analyst</i><br/><br/>
       📧 Open to opportunities in Data Analytics & Business Intelligence<br/>
-      🔗 <a href="https://github.com/SubhamKumarSingh">GitHub</a> •
-      <a href="https://www.linkedin.com/in/subhamkumarsingh">LinkedIn</a>
+      🔗 <a href="https://github.com/SubhamKumarSingh2114">GitHub</a> •
+      <a href="https://www.linkedin.com/in/subham-kumar-singh-7864702a3/">LinkedIn</a>
     </td>
   </tr>
 </table>
